@@ -5,7 +5,7 @@ A personal diary application built with Ionic/Angular that combines diary manage
 
 How to run
  - Install ionic cli if not installed: npm install -g @ionic/cli
- - Clone the repo from the github: git clone <url>
+ - Clone the repo from the github: git clone https://github.com/1V4NK0/myProjectFE.git
  - Install npm if not installed using node.js: https://nodejs.org/
  - Install all the dependencies by running this command: npm i
  - Go to the server folder to run node.js server: cd server
