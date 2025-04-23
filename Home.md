@@ -13,7 +13,7 @@ How to run
  - Go back to the src folder and run this command: ionic serve
 
 Features 
- Diary Management
+Diary Management
  - View Entries: Click any card to see full entry
  - Add Entry: Click "Add Log" button to create new entry
  - Delete Entry: Open entry and click delete button
