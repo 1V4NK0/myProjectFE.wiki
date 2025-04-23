@@ -13,12 +13,10 @@ How to run
  - Go back to the src folder and run this command: ionic serve
 
 Features 
-Diary Management
  - View Entries: Click any card to see full entry
  - Add Entry: Click "Add Log" button to create new entry
  - Delete Entry: Open entry and click delete button
  - Preview: Cards show shortened content with "..."
- Inspirational Content
  - Quote of the Day: Fresh inspiration daily
  - Random Quotes: Get different quotes anytime
  - Quote Images: Visual inspiration
