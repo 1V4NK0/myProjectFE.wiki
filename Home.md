@@ -21,6 +21,8 @@ Features
  - Random Quotes: Get different quotes anytime
  - Quote Images: Visual inspiration
  - Supabase as a backend to store your diary securely
+ - Toast capacitor to enhance UI/UX
+ - node.js server to handle API requests
 
 
 Note: one of the requirements was to use data persistence using IonicStorageModule and I've decided to go further and set up my own backend to make it more interesting, I hope it's no problem. 
