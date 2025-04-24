@@ -20,3 +20,6 @@ Features
  - Quote of the Day: Fresh inspiration daily
  - Random Quotes: Get different quotes anytime
  - Quote Images: Visual inspiration
+
+
+Note: one of the requirements was to use data persistence using IonicStorageModule and I've decided to go further and set up my own backend to make it more interesting, I hope it's no problem. 
