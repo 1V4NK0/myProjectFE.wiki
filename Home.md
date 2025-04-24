@@ -1,7 +1,7 @@
 Welcome to the Front End project wiki!
 
 Overview
-A personal diary application built with Ionic/Angular that combines diary management with daily inspirational content from ZenQuotes API.
+- A personal diary application built with Ionic/Angular that combines diary management with daily inspirational content from ZenQuotes API.
 
 How to run
  - Install ionic cli if not installed: npm install -g @ionic/cli
@@ -20,6 +20,7 @@ Features
  - Quote of the Day: Fresh inspiration daily
  - Random Quotes: Get different quotes anytime
  - Quote Images: Visual inspiration
+ - Supabase as a backend to store your diary securely
 
 
 Note: one of the requirements was to use data persistence using IonicStorageModule and I've decided to go further and set up my own backend to make it more interesting, I hope it's no problem. 
